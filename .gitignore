@@ -1,0 +1,8 @@
+# -> mod file
+*.mod
+
+# -> sum file
+*.sum
+
+# -> exe file
+*.exe
